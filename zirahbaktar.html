@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zirahbaktar | Ifrah Tariq</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header class="header">
+    <a class="logo" href="index.html">Ifrah Tariq</a>
+    <button class="menu-button" type="button" onclick="toggleMenu()">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#work">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="cs-projects.html">Projects</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+      <li><a href="journal.html">Journal</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="rizq-umt.html">RIZQ-UMT</a></li>
+      <li><a href="about.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="label">02 &middot; Zirahbaktar</p>
+      <h1>Modest wear,<br>shown with care</h1>
+      <p class="lead">I am a co-founder of Zirahbaktar, a modest-wear brand (July 2024 to present). I work on its creative direction and content.</p>
+      <p><a class="button" href="https://www.instagram.com/zirahbaktar/" target="_blank" rel="noopener">Visit Instagram</a></p>
+    </section>
+
+    <section class="section">
+      <h2>Brand visuals</h2>
+      <div class="row">
+        <figure class="half">
+          <button class="picture" type="button" onclick="openImage('assets/images/zirahbaktar/collection-trio.jpg', 'Garden collection')">
+            <img src="assets/images/zirahbaktar/collection-trio.jpg" alt="Three women in pink, mocha and cream modest dresses, seen from behind">
+          </button>
+          <figcaption><strong>Garden collection</strong><br>Tiered dresses with tonal scarves.</figcaption>
+        </figure>
+        <figure class="half">
+          <button class="picture" type="button" onclick="openImage('assets/images/zirahbaktar/collection-reading.jpg', 'The reading corner')">
+            <img src="assets/images/zirahbaktar/collection-reading.jpg" alt="A woman in a coral-pink outfit reading in a wooden chair">
+          </button>
+          <figcaption><strong>The reading corner</strong><br>A coral-pink set against old brickwork.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>My role as co-founder</h2>
+      <div class="row">
+        <div class="half">
+        <figure class="">
+          <button class="picture" type="button" onclick="openImage('assets/images/zirahbaktar/logo.jpg', 'Zirahbaktar')">
+            <img src="assets/images/zirahbaktar/logo.jpg" alt="Zirahbaktar logo in Urdu and English">
+          </button>
+          <figcaption><strong>Zirahbaktar</strong><br>The brand mark as shown on its posts.</figcaption>
+        </figure>
+        </div>
+        <ul class="list half">
+          <li>Managing vendors, tailors and material supply end to end</li>
+          <li>Social media posts and marketing creatives in Canva</li>
+          <li>Shoot concepts and moodboards</li>
+          <li>Styling ideas and visual directions</li>
+          <li>Creating and editing short-form video</li>
+          <li>Trying new editing styles and social media trends</li>
+          <li>Contributing to a consistent visual identity</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="row">
+        <div class="soon third">
+          <p class="label">Coming soon</p>
+          <h3>Social creatives</h3>
+          <p>Instagram post designs will be added here.</p>
+        </div>
+        <div class="soon third">
+          <p class="label">Coming soon</p>
+          <h3>Moodboards</h3>
+          <p>Shoot concepts and styling ideas will be added here.</p>
+        </div>
+        <div class="soon third">
+          <p class="label">Coming soon</p>
+          <h3>Brand videos</h3>
+          <p>Selected videos will be added here.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Ifrah Tariq</p>
+    <p><a href="mailto:ifraah.taariq@gmail.com">Email</a> &nbsp; <a href="https://www.linkedin.com/in/ifrah-tariq157/" target="_blank" rel="noopener">LinkedIn</a></p>
+    <p><a href="#top">Back to top &uarr;</a></p>
+  </footer>
+
+  <div class="popup" id="image-popup">
+    <div class="popup-box">
+      <div class="popup-top">
+        <h2 id="image-title">Image</h2>
+        <button type="button" id="image-close" onclick="closeImage()">Close</button>
+      </div>
+      <img id="big-image" src="assets/images/digibyifrah/logo.jpg" alt="Larger view of the selected picture">
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DigiByIfrah | Ifrah Tariq</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header class="header">
+    <a class="logo" href="index.html">Ifrah Tariq</a>
+    <button class="menu-button" type="button" onclick="toggleMenu()">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#work">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="cs-projects.html">Projects</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+      <li><a href="journal.html">Journal</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="rizq-umt.html">RIZQ-UMT</a></li>
+      <li><a href="about.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="label">03 &middot; DigiByIfrah</p>
+      <h1>Digital design<br>for everyday</h1>
+      <p class="lead">My Etsy store. I design digital products and handle mockups, promotional graphics, product research and keyword research.</p>
+      <p><a class="button" href="https://www.etsy.com/shop/DigiByIfrah" target="_blank" rel="noopener">Visit my Etsy shop</a></p>
+    </section>
+
+    <section class="section">
+      <h2>Digital planners</h2>
+      <div class="row">
+        <figure class="half">
+          <button class="picture" type="button" onclick="openImage('assets/images/digibyifrah/weekly-planner.jpg', 'Undated weekly planner')">
+            <img src="assets/images/digibyifrah/weekly-planner.jpg" alt="Undated weekly planner shown on tablets">
+          </button>
+          <figcaption><strong>Undated weekly planner</strong><br>Hyperlinked pages, 15+ pages.</figcaption>
+        </figure>
+        <figure class="half">
+          <button class="picture" type="button" onclick="openImage('assets/images/digibyifrah/daily-planner.jpg', 'Daily planner')">
+            <img src="assets/images/digibyifrah/daily-planner.jpg" alt="Daily planner shown on two tablets">
+          </button>
+          <figcaption><strong>Daily planner</strong><br>Digital and printable.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Wedding invitations and websites</h2>
+      <div class="row">
+        <figure class="half">
+          <button class="picture" type="button" onclick="openImage('assets/images/digibyifrah/wedding-invitation.jpg', 'Interactive wedding invitation')">
+            <img src="assets/images/digibyifrah/wedding-invitation.jpg" alt="Olive and cream wedding invitation">
+          </button>
+          <figcaption><strong>Interactive wedding invitation</strong><br>With music, story and RSVP.</figcaption>
+        </figure>
+        <figure class="half">
+          <button class="picture" type="button" onclick="openImage('assets/images/digibyifrah/wedding-website.jpg', 'Wedding website template')">
+            <img src="assets/images/digibyifrah/wedding-website.jpg" alt="Navy blue wedding website preview">
+          </button>
+          <figcaption><strong>Wedding website template</strong><br>Five pre-designed pages.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="row">
+        <div class="soon full">
+          <p class="label">Coming soon</p>
+          <h3>Resume templates</h3>
+          <p>ATS-friendly templates will be shown here.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Ifrah Tariq</p>
+    <p><a href="mailto:ifraah.taariq@gmail.com">Email</a> &nbsp; <a href="https://www.linkedin.com/in/ifrah-tariq157/" target="_blank" rel="noopener">LinkedIn</a></p>
+    <p><a href="#top">Back to top &uarr;</a></p>
+  </footer>
+
+  <div class="popup" id="image-popup">
+    <div class="popup-box">
+      <div class="popup-top">
+        <h2 id="image-title">Image</h2>
+        <button type="button" id="image-close" onclick="closeImage()">Close</button>
+      </div>
+      <img id="big-image" src="assets/images/digibyifrah/logo.jpg" alt="Larger view of the selected picture">
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

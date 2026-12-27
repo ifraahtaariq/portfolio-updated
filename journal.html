@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Journal | Ifrah Tariq</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header class="header">
+    <a class="logo" href="index.html">Ifrah Tariq</a>
+    <button class="menu-button" type="button" onclick="toggleMenu()">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#work">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="cs-projects.html">Projects</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+      <li><a href="journal.html" class="active">Journal</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="rizq-umt.html">RIZQ-UMT</a></li>
+      <li><a href="about.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="label">Learning journal</p>
+      <h1>Notes from<br>building this</h1>
+      <p class="lead">What I learned, what went wrong and what I would improve.</p>
+    </section>
+    <section class="section">
+      <article class="box entry">
+        <p class="label">20 December 2026 &middot; Deployment</p>
+        <h3>A live link that stopped working</h3>
+        <p class="todo">Draft: rewrite in my own words before submitting.</p>
+        <p><strong>What I learned:</strong> A deployment address can point to one temporary build. The main production address is safer to share.</p>
+        <p><strong>Challenge:</strong> The first MediCare link said the deployment had been removed.</p>
+        <p><strong>How it was resolved:</strong> It was replaced with the new production link, which opens correctly.</p>
+        <p><strong>What to improve:</strong> Open every external link before submitting.</p>
+      </article>
+      <article class="box entry">
+        <p class="label">20 December 2026 &middot; HTML iframes</p>
+        <h3>Embedding videos from Google Drive</h3>
+        <p class="todo">Draft: rewrite in my own words before submitting.</p>
+        <p><strong>What I learned:</strong> An iframe can show Drive's player inside my page if the file is shared with anyone who has the link.</p>
+        <p><strong>Challenge:</strong> The player opened but the video kept loading in one test browser.</p>
+        <p><strong>How it was resolved:</strong> A link to open the video in Drive was added under the player.</p>
+        <p><strong>What to improve:</strong> Test in two browsers, or store small videos in the project and use the video tag.</p>
+      </article>
+      <article class="box entry">
+        <p class="label">20 December 2026 &middot; JavaScript</p>
+        <h3>Keeping code I can explain</h3>
+        <p class="todo">Draft: rewrite in my own words before submitting.</p>
+        <p><strong>What I learned:</strong> The class of an element can be read and changed with className.</p>
+        <p><strong>Challenge:</strong> The first menu code used a method that was not in my lectures.</p>
+        <p><strong>How it was resolved:</strong> It was replaced with a simple if and else.</p>
+        <p><strong>What to improve:</strong> Practise writing these functions from memory.</p>
+        <pre>if (menu.className === "open") {
+  menu.className = "";
+} else {
+  menu.className = "open";
+}</pre>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Ifrah Tariq</p>
+    <p><a href="mailto:ifraah.taariq@gmail.com">Email</a> &nbsp; <a href="https://www.linkedin.com/in/ifrah-tariq157/" target="_blank" rel="noopener">LinkedIn</a></p>
+    <p><a href="#top">Back to top &uarr;</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

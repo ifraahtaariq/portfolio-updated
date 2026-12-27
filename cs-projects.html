@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Science | Ifrah Tariq</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header class="header">
+    <a class="logo" href="index.html">Ifrah Tariq</a>
+    <button class="menu-button" type="button" onclick="toggleMenu()">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#work">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="cs-projects.html" class="active">Projects</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+      <li><a href="journal.html">Journal</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="rizq-umt.html">RIZQ-UMT</a></li>
+      <li><a href="about.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="label">04 &middot; Computer Science</p>
+      <h1>Projects<br>and skills</h1>
+      <p class="lead">BSc Computer Science at UMT Lahore. Course projects and the tools I have worked with.</p>
+    </section>
+
+    <section class="section">
+      <h2>Featured project</h2>
+      <article class="box row">
+        <div class="half">
+          <button class="picture" type="button" onclick="openImage('assets/images/cs-projects/medicare.jpg', 'MediCare')">
+            <img src="assets/images/cs-projects/medicare.jpg" alt="MediCare welcome screen with language choice, Create Account and Login buttons">
+          </button>
+        </div>
+        <div class="half">
+          <h3>MediCare</h3>
+          <p>A patient health portal: manage basic health information, explore general health guidance and discover doctors in Lahore. It offers English or Urdu and has an AI Doctor button.</p>
+          <p><a class="button" href="https://medi-care-one-sable.vercel.app/" target="_blank" rel="noopener">Visit live site</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2>MediCare screens</h2>
+      <div class="row">
+        <figure class="third">
+          <button class="picture" type="button" onclick="openImage('assets/images/cs-projects/medicare.jpg', 'Welcome screen')">
+            <img src="assets/images/cs-projects/medicare.jpg" alt="MediCare welcome screen with English and Urdu choices">
+          </button>
+          <figcaption>Welcome screen</figcaption>
+        </figure>
+        <figure class="third">
+          <button class="picture" type="button" onclick="openImage('assets/images/cs-projects/medicare-login.jpg', 'Login')">
+            <img src="assets/images/cs-projects/medicare-login.jpg" alt="MediCare login page">
+          </button>
+          <figcaption>Login</figcaption>
+        </figure>
+        <figure class="third">
+          <button class="picture" type="button" onclick="openImage('assets/images/cs-projects/medicare-signup.jpg', 'Create account')">
+            <img src="assets/images/cs-projects/medicare-signup.jpg" alt="MediCare create account page">
+          </button>
+          <figcaption>Create account</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Project gallery</h2>
+      <p class="filters">
+        <button class="button" type="button" onclick="filterProjects('all')">All</button>
+        <button class="button" type="button" onclick="filterProjects('web')">Web</button>
+        <button class="button" type="button" onclick="filterProjects('database')">Database</button>
+        <button class="button" type="button" onclick="filterProjects('network')">Networks</button>
+        <button class="button" type="button" onclick="filterProjects('cpp')">C++</button>
+        <button class="button" type="button" onclick="filterProjects('ml')">Machine Learning</button>
+      </p>
+      <p id="no-results">No projects in this category yet.</p>
+      <div class="row">
+        <article class="box third project web database">
+          <p class="label">Database Systems</p>
+          <h3>Food Delivery App</h3>
+          <p>Restaurants, riders, users and owners, focused on database management.</p>
+          <ul class="tags"><li>SQL</li><li>ER Diagrams</li><li>HTML</li><li>Python</li></ul>
+          <p class="small">Status: Course project</p>
+          <p><a href="case-studies.html#food">Read case study</a></p>
+        </article>
+        <article class="box third project network">
+          <p class="label">Computer Networks</p>
+          <h3>PCAP Forensics</h3>
+          <p>Traffic analysis, threat identification and attack isolation.</p>
+          <ul class="tags"><li>Wireshark</li><li>Protocols</li></ul>
+          <p class="small">Status: Course project</p>
+          <p><a href="case-studies.html#pcap">Read case study</a></p>
+        </article>
+        <article class="box third project cpp">
+          <p class="label">Data Structures</p>
+          <h3>Loan Tracking System</h3>
+          <p>Borrower records, payment schedules and balances.</p>
+          <ul class="tags"><li>C++</li><li>Data Structures</li></ul>
+          <p class="small">Status: Course project</p>
+          <p><a href="case-studies.html#loan">Read case study</a></p>
+        </article>
+        <article class="box third project web">
+          <img src="assets/images/cs-projects/medicare.jpg" alt="MediCare welcome screen">
+          <p class="label">Web application</p>
+          <h3>MediCare</h3>
+          <p>A web app for managing your health in one place.</p>
+          <ul class="tags"><li>Web</li></ul>
+          <p class="small">Status: Live online</p>
+          <p><a href="https://medi-care-one-sable.vercel.app/" target="_blank" rel="noopener">Visit live site</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Skills and levels</h2>
+      <div class="table-wrap">
+      <table>
+        <tr><th>Category</th><th>Skill</th><th>Level</th><th>Evidence</th></tr>
+        <tr><td>Data</td><td>Data Science</td><td>Foundational understanding (elective)</td><td><a href="career.html">Career pathway</a></td></tr>
+        <tr><td>Web</td><td>HTML, CSS</td><td>Foundational understanding</td><td><a href="index.html">This website</a></td></tr>
+        <tr><td>Web</td><td>JavaScript</td><td>Foundational understanding</td><td><a href="journal.html">Journal</a></td></tr>
+        <tr><td>Programming</td><td>Python, C++, OOP</td><td>Foundational understanding</td><td><a href="case-studies.html#loan">Loan Tracking</a></td></tr>
+        <tr><td>Data</td><td>SQL, MySQL, database design</td><td>Foundational understanding</td><td><a href="case-studies.html#food">Food Delivery</a></td></tr>
+        <tr><td>Networks</td><td>Wireshark, Cisco Packet Tracer</td><td>Foundational understanding</td><td><a href="case-studies.html#pcap">PCAP Forensics</a></td></tr>
+        <tr><td>Design</td><td>Canva, CapCut</td><td>Applied independently in a project</td><td><a href="digibyifrah.html">DigiByIfrah</a>, <a href="video-editing.html">Videos</a></td></tr>
+        <tr><td>Tools</td><td>Figma, MS Office</td><td>Foundational understanding</td><td><a href="rizq-umt.html">RIZQ-UMT (Excel)</a></td></tr>
+        <tr><td>Professional</td><td>Teamwork, organising</td><td>Applied in a leadership role</td><td><a href="rizq-umt.html">RIZQ-UMT</a></td></tr>
+      </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Learning now and next</h2>
+      <div class="row">
+        <div class="box third">
+          <h3>Currently learning</h3>
+          <p>Data Science (my elective).</p>
+        </div>
+        <div class="box third">
+          <h3>Priority gaps</h3>
+          <p>Statistics, Python data libraries and my first data project.</p>
+        </div>
+        <div class="box third">
+          <h3>Also next</h3>
+          <p>Premiere Pro, After Effects and DaVinci Resolve.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Ifrah Tariq</p>
+    <p><a href="mailto:ifraah.taariq@gmail.com">Email</a> &nbsp; <a href="https://www.linkedin.com/in/ifrah-tariq157/" target="_blank" rel="noopener">LinkedIn</a></p>
+    <p><a href="#top">Back to top &uarr;</a></p>
+  </footer>
+
+  <div class="popup" id="image-popup">
+    <div class="popup-box">
+      <div class="popup-top">
+        <h2 id="image-title">Image</h2>
+        <button type="button" id="image-close" onclick="closeImage()">Close</button>
+      </div>
+      <img id="big-image" src="assets/images/digibyifrah/logo.jpg" alt="Larger view of the selected picture">
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

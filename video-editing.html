@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Editing | Ifrah Tariq</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header class="header">
+    <a class="logo" href="index.html">Ifrah Tariq</a>
+    <button class="menu-button" type="button" onclick="toggleMenu()">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#work">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="cs-projects.html">Projects</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+      <li><a href="journal.html">Journal</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="rizq-umt.html">RIZQ-UMT</a></li>
+      <li><a href="about.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="label">01 &middot; Video Editing</p>
+      <h1>Cut, paced<br>and captioned</h1>
+      <p class="lead">Editing videos and fan edits since 2020 with CapCut: short-form and talking-head videos, transitions, effects and pacing.</p>
+    </section>
+
+    <section class="section">
+      <div class="row">
+        <article class="video third">
+          <button class="thumb" type="button" onclick="openVideo('1wStFXaXkQAJ_6vfn_luc5QcJRBJTOhKY', 'Talking head I', 'tall')">
+            <img src="assets/images/video-editing/talking-head-1.jpg" alt="Play Talking head I">
+            <span class="play">&#9654;</span>
+          </button>
+          <h3>Talking head I</h3>
+          <p>A low-light edit with on-screen captions.</p>
+        </article>
+        <article class="video third">
+          <button class="thumb" type="button" onclick="openVideo('1I9_x1oJ-PF_c5xxneUzxey2__W02grzj', 'Talking head II', 'tall')">
+            <img src="assets/images/video-editing/talking-head-2.jpg" alt="Play Talking head II">
+            <span class="play">&#9654;</span>
+          </button>
+          <h3>Talking head II</h3>
+          <p>A vertical video filmed in a car.</p>
+        </article>
+        <article class="video third">
+          <button class="thumb" type="button" onclick="openVideo('1PfBMEMPi2sS5U5zfFtJb6MPZxZWEjKv-', 'Belt advertising', 'tall')">
+            <img src="assets/images/video-editing/belt-ad.jpg" alt="Play Belt advertising">
+            <span class="play">&#9654;</span>
+          </button>
+          <h3>Belt advertising</h3>
+          <p>A vertical product promo with text callouts.</p>
+        </article>
+        <article class="video full">
+          <button class="thumb" type="button" onclick="openVideo('1qYH2beKvYxyUdSQ48ibqfgXygGNJSRSg', 'Interview edit', 'wide')">
+            <img src="assets/images/video-editing/landscape-edit.jpg" alt="Play Interview edit">
+            <span class="play">&#9654;</span>
+          </button>
+          <h3>Interview edit</h3>
+          <p>A landscape edit with title text.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Ifrah Tariq</p>
+    <p><a href="mailto:ifraah.taariq@gmail.com">Email</a> &nbsp; <a href="https://www.linkedin.com/in/ifrah-tariq157/" target="_blank" rel="noopener">LinkedIn</a></p>
+    <p><a href="#top">Back to top &uarr;</a></p>
+  </footer>
+
+  <div class="popup" id="video-popup">
+    <div class="popup-box">
+      <div class="popup-top">
+        <h2 id="video-title">Video</h2>
+        <button type="button" id="video-close" onclick="closeVideo()">Close</button>
+      </div>
+      <iframe id="video-frame" class="tall" title="Video player" allow="autoplay; fullscreen" allowfullscreen></iframe>
+      <p><a id="video-link" href="#" target="_blank" rel="noopener">Not loading? Open in Google Drive</a></p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
